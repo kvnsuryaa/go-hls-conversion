@@ -1,0 +1,6 @@
+stored/encrypted_hls/*
+stored/hls/*
+stored/video/*
+
+.env
+!.gitkeep
